@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    gap: 35px;
+    width: 1530px;
+    height: 105vh;
+    padding-top: 80px;
+    position: relative;
+    background-color: black;
+    /* background: linear-gradient(#E1D6EE,#E1E9F2,#E2EDE5,#FEEDDA,#FFDADB); */
+    background: linear-gradient(#E0B6F4,#F3B5E3,#BFDEF4,#B9E9E9,#FFCAB5);
+}
+p{
+    text-align: center;
+    font-size: 100px;
+    color: #793a47;
+    font-weight: bold;
+    font-style: italic;
+}
+h6{
+   text-align: center;
+    font-size: 40px;
+    color: #793a47;
+    font-weight: bold;
+    font-style: italic; 
+}
+.child1{
+    width: 200px;
+    height: 200px;
+    border-radius: 10%;
+    border: 1px solid black;
+    background-color: whitesmoke;
+    position: relative;
+    position: absolute;
+    top: 500px;
+    left: 180px;
+    transition: all ease-in 1s;
+}
+.child1:hover{
+    transform: scale(1.5);
+}
+.child1 a{
+    text-decoration: none;
+}
+h5{
+    font-size: 20px;
+    color: black;
+}
+.child2{
+    width: 200px;
+    height: 200px;
+    border-radius: 10%;
+    border: 1px solid black;
+    background-color: whitesmoke;
+    position: absolute;
+    top: 500px;
+    left: 480px;
+    transition: all ease-in 1s;
+}
+.child2:hover{
+    transform: scale(1.5);
+}
+.child2 a{
+    text-decoration: none;
+}
+h5{
+    font-size: 20px;
+    color: black;
+}
+.child3{
+    width: 200px;
+    height: 200px;
+    border-radius: 10%;
+    border: 1px solid black;
+    background-color: whitesmoke;
+    position: absolute;
+    top: 500px;
+    left: 780px;
+    transition: all ease-in 1s;
+}
+.child3:hover{
+    transform: scale(1.5);
+}
+.child3 a{
+    text-decoration: none;
+}
+h5{
+    font-size: 20px;
+    color: black;
+}
+.child4{
+    width: 200px;
+    height: 200px;
+    border-radius: 10%;
+    border: 1px solid black;
+    background-color: whitesmoke;
+    position: absolute;
+    top: 500px;
+    left: 1080px;
+    transition: all ease-in 1s;
+}
+.child4:hover{
+    transform: scale(1.5);
+}
+.child4 a{
+    text-decoration: none;
+}
+h5{
+    font-size: 20px;
+    color: black;
+}
+.child-1{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: 10px;
+    left: 50px;
+}
+.child--1{
+    width: 200px;
+    height: 40px;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius: 20px;
+    background-color: black;
+    position: absolute;
+    top: 160px;
+}
+.child-2{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: 10px;
+    left: 50px;
+}
+.child--2{
+    width: 200px;
+    height: 40px;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius: 20px;
+    background-color: black;
+    position: absolute;
+    top: 160px;
+}
+.child-3{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: 10px;
+    left: 50px;
+}
+.child--3{
+    width: 200px;
+    height: 40px;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius: 20px;
+    background-color: black;
+    position: absolute;
+    top: 160px;
+}
+.child-4{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: 10px;
+    left: 50px;
+}
+.child--4{
+    width: 200px;
+    height: 40px;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius: 20px;
+    background-color: black;
+    position: absolute;
+    top: 160px;
+}
+.ant-design--product-outlined {
+  display: inline-block;
+  padding-top: 90px;
+  width: 74px;
+  height: 74px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Cpath fill='%23fff' fill-rule='evenodd' d='M464 144c8.837 0 16 7.163 16 16v304c0 8.836-7.163 16-16 16H160c-8.837 0-16-7.164-16-16V160c0-8.837 7.163-16 16-16zm-52 68H212v200h200zm493.333 87.686c6.248 6.248 6.248 16.379 0 22.627l-181.02 181.02c-6.248 6.248-16.378 6.248-22.627 0l-181.019-181.02c-6.248-6.248-6.248-16.379 0-22.627l181.02-181.02c6.248-6.248 16.378-6.248 22.627 0zm-84.853 11.313L713 203.52L605.52 311L713 418.48zM464 544c8.837 0 16 7.164 16 16v304c0 8.837-7.163 16-16 16H160c-8.837 0-16-7.163-16-16V560c0-8.836 7.163-16 16-16zm-52 68H212v200h200zm452-68c8.837 0 16 7.164 16 16v304c0 8.837-7.163 16-16 16H560c-8.837 0-16-7.163-16-16V560c0-8.836 7.163-16 16-16zm-52 68H612v200h200z'/%3E%3C/svg%3E");
+}
+.mdi--github {
+  display: inline-block;
+  width: 74px;
+  height: 34px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2'/%3E%3C/svg%3E");
+}
+.eva--color-palette-fill {
+  display: inline-block;
+  padding-top: 90px;
+  width: 74px;
+  height: 74px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M19.54 5.08A10.6 10.6 0 0 0 11.91 2a10 10 0 0 0-.05 20a2.58 2.58 0 0 0 2.53-1.89a2.52 2.52 0 0 0-.57-2.28a.5.5 0 0 1 .37-.83h1.65A6.15 6.15 0 0 0 22 11.33a8.48 8.48 0 0 0-2.46-6.25m-12.7 9.66a1.5 1.5 0 1 1 .4-2.08a1.49 1.49 0 0 1-.4 2.08M8.3 9.25a1.5 1.5 0 1 1-.55-2a1.5 1.5 0 0 1 .55 2M11 7a1.5 1.5 0 1 1 1.5-1.5A1.5 1.5 0 0 1 11 7m5.75.8a1.5 1.5 0 1 1 .55-2a1.5 1.5 0 0 1-.55 2'/%3E%3C/svg%3E");
+}
+.heroicons--code-bracket-16-solid {
+  display: inline-block;
+  padding-top: 90px;
+  width: 74px;
+  height: 74px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23fff' fill-rule='evenodd' d='M4.78 4.97a.75.75 0 0 1 0 1.06L2.81 8l1.97 1.97a.75.75 0 1 1-1.06 1.06l-2.5-2.5a.75.75 0 0 1 0-1.06l2.5-2.5a.75.75 0 0 1 1.06 0m6.44 0a.75.75 0 0 0 0 1.06L13.19 8l-1.97 1.97a.75.75 0 1 0 1.06 1.06l2.5-2.5a.75.75 0 0 0 0-1.06l-2.5-2.5a.75.75 0 0 0-1.06 0M8.856 2.008a.75.75 0 0 1 .636.848l-1.5 10.5a.75.75 0 0 1-1.484-.212l1.5-10.5a.75.75 0 0 1 .848-.636' clip-rule='evenodd'/%3E%3C/svg%3E");
+}
+.ic--round-person-pin {
+  display: inline-block;
+  padding-top: 90px;
+  width: 74px;
+  height: 74px;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M19 2H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h4l2.29 2.29c.39.39 1.02.39 1.41 0L15 20h4c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2m-7 3.3c1.49 0 2.7 1.21 2.7 2.7s-1.21 2.7-2.7 2.7S9.3 9.49 9.3 8s1.21-2.7 2.7-2.7M18 16H6v-.9c0-2 4-3.1 6-3.1s6 1.1 6 3.1z'/%3E%3C/svg%3E");
+}
